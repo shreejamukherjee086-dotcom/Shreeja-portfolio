@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreeja Mukherjee - Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+     <a href="C:\Users\shree\OneDrive\Desktop\portfolio\Shreeja Mukherjee - Resume.pdf" download="Shreeja_Mukherjee_Resume.pdf" class="btn-primary">
+  📄 Download CV
+</a>
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: #f3f4f6;
+            color: #1f2937;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .resume-container {
+            width: 210mm;
+            min-height: 297mm;
+            background: #ffffff;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            display: grid;
+            grid-template-columns: 260px 1fr;
+        }
+
+        /* Left Sidebar Styling */
+        .sidebar {
+            background: #1e293b;
+            color: #ffffff;
+            padding: 35px 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .profile-wrapper {
+            text-align: center;
+        }
+
+        /* Profile Picture Styling */
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center 20%;
+            border: 4px solid #6366f1;
+            margin-bottom: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .sidebar h3 {
+            font-size: 0.95rem;
+            color: #818cf8;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 5px;
+        }
+
+        .contact-info p {
+            font-size: 0.82rem;
+            color: #cbd5e1;
+            margin-bottom: 8px;
+            word-break: break-all;
+            line-height: 1.4;
+        }
+
+        .skill-group {
+            margin-bottom: 12px;
+        }
+
+        .skill-title {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #e2e8f0;
+            margin-bottom: 4px;
+        }
+
+        .skill-tags {
+            font-size: 0.8rem;
+            color: #94a3b8;
+            line-height: 1.4;
+        }
+
+        /* Right Content Area */
+        .main-content {
+            padding: 40px 35px;
+        }
+
+        .header-title h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #0f172a;
+            letter-spacing: -0.5px;
+        }
+
+        .header-title h2 {
+            font-size: 1.05rem;
+            color: #4f46e5;
+            font-weight: 600;
+            margin-top: 2px;
+            margin-bottom: 20px;
+        }
+
+        .section-block {
+            margin-bottom: 24px;
+        }
+
+        .section-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #0f172a;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 4px;
+            margin-bottom: 12px;
+        }
+
+        .summary-text {
+            font-size: 0.88rem;
+            color: #475569;
+            line-height: 1.6;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .item-header h4 {
+            font-size: 0.98rem;
+            color: #1e293b;
+            font-weight: 600;
+        }
+
+        .item-date {
+            font-size: 0.8rem;
+            color: #64748b;
+            font-weight: 500;
+        }
+
+        .item-sub {
+            font-size: 0.85rem;
+            color: #4f46e5;
+            font-weight: 500;
+            margin-bottom: 6px;
+        }
+
+        .project-tech {
+            font-size: 0.78rem;
+            background-color: #f1f5f9;
+            color: #475569;
+            padding: 2px 8px;
+            border-radius: 4px;
+            display: inline-block;
+            margin-bottom: 6px;
+            font-weight: 500;
+        }
+
+        ul.bullets {
+            margin-left: 16px;
+        }
+
+        ul.bullets li {
+            font-size: 0.85rem;
+            color: #475569;
+            margin-bottom: 4px;
+            line-height: 1.5;
+        }
+
+        .print-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #4f46e5;
+            color: #fff;
+            border: none;
+            padding: 12px 24px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(79, 70, 229, 0.4);
+        }
+
+        @media print {
+            body {
+                background: none;
+                padding: 0;
+            }
+            .resume-container {
+                box-shadow: none;
+            }
+            .print-btn {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <button class="print-btn" onclick="window.print()">🖨️ Download PDF</button>
+
+    <div class="resume-container">
+        
+        <!-- Left Sidebar -->
+        <aside class="sidebar">
+            <div class="profile-wrapper">
+                <img src="C:\Users\shree\OneDrive\Desktop\portfolio\img\portfolio.jpg.jpeg" alt="Shreeja Mukherjee" class="profile-img">
+            </div>
+
+            <div class="contact-info">
+                <h3>Contact</h3>
+                <p>📞 +91 9062112214[cite: 1]</p>
+                <p>📧 shreejamukherjee086@gmail.com[cite: 1]</p>
+                <p>🔗 linkedin.com/in/ShreejaMukherjee[cite: 1]</p>
+            </div>
+
+            <div>
+                <h3>Technical Skills</h3>
+                <div class="skill-group">
+                    <div class="skill-title">Programming</div>
+                    <div class="skill-tags">C, C++, Python, Java[cite: 1]</div>
+                </div>
+                <div class="skill-group">
+                    <div class="skill-title">Machine Learning & Tools</div>
+                    <div class="skill-tags">TensorFlow, OpenCV, Streamlit, Git, MATLAB[cite: 1]</div>
+                </div>
+                <div class="skill-group">
+                    <div class="skill-title">Web Technologies</div>
+                    <div class="skill-tags">HTML, CSS, JavaScript, Flask[cite: 1]</div>
+                </div>
+                <div class="skill-group">
+                    <div class="skill-title">Core Subjects</div>
+                    <div class="skill-tags">Data Structures, DBMS, Machine Learning, OOPs[cite: 1]</div>
+                </div>
+            </div>
+
+            <div>
+                <h3>Soft Skills</h3>
+                <div class="skill-tags">Communication, Teamwork, Problem-Solving, Leadership[cite: 1]</div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="header-title">
+                <h1>SHREEJA MUKHERJEE</h1>[cite: 1]
+                <h2>B.Tech CSE (Artificial Intelligence & Machine Learning)</h2>[cite: 1]
+            </div>
+
+            <div class="section-block">
+                <div class="section-title">Objective</div>
+                <p class="summary-text">
+                    Engineering student specializing in Computer Science with strong knowledge of data structures and programming[cite: 1]. Seeking an internship to apply technical and problem-solving skills in real-world projects[cite: 1].
+                </p>
+            </div>
+
+            <div class="section-block">
+                <div class="section-title">Education</div>
+                <div class="item-header">
+                    <h4>B.Tech in Computer Science & Engineering (AI & ML)</h4>[cite: 1]
+                    <span class="item-date">2023 – 2027</span>[cite: 1]
+                </div>
+                <div class="item-sub">Techno Bengal Institute of Technology</div>[cite: 1]
+                <p class="summary-text"><strong>CGPA:</strong> 7.5 / 10</p>[cite: 1]
+            </div>
+
+            <div class="section-block">
+                <div class="section-title">Key Projects</div>
+
+                <div style="margin-bottom: 14px;">
+                    <div class="item-header">
+                        <h4>Blood Group Detection Using Fingerprint</h4>[cite: 1]
+                    </div>
+                    <span class="project-tech">Streamlit (Python) • OpenCV • TensorFlow</span>[cite: 1]
+                    <ul class="bullets">
+                        <li>Developed a non-invasive AI-based system that detects a person's blood group from their fingerprint using biometric pattern analysis and machine learning classification[cite: 1].</li>
+                        <li>Delivered immediate blood group detection for urgent medical needs with no needles or pain[cite: 1].</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="item-header">
+                        <h4>Career Path Recommendation System</h4>[cite: 1]
+                    </div>
+                    <span class="project-tech">HTML • CSS • Flask</span>[cite: 1]
+                    <ul class="bullets">
+                        <li>Developed a web-based career recommendation system to calculate career match percentage, provide skill gap analysis, suggest a career growth roadmap, rank careers based on suitability, and predict salary[cite: 1].</li>
+                        <li>Designed for seamless integration with machine learning models, chatbots, and mobile app versions[cite: 1].</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-block">
+                <div class="section-title">Achievements</div>
+                <ul class="bullets">
+                    <li>Active participant in competitive hackathons[cite: 1].</li>
+                    <li>Earned certifications for machine learning, software, and hardware-based project competitions[cite: 1].</li>
+                </ul>
+            </div>
+        </main>
+
+    </div>
+
+</body>
+</html>
